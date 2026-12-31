@@ -45,7 +45,7 @@ export function LampNavigator() {
         <Stack.Screen
           name="RoomPlan"
           component={RoomPlanScreen}
-          options={{ title: 'Mabuktogel lamp row' }}
+          options={{ title: 'Mabuktogel lamp' }}
         />
         <Stack.Screen name="LampList" component={LampListScreen} options={{ title: 'Lamps' }} />
         <Stack.Screen name="EveningRoom" component={EveningRoomScreen} options={{ title: 'Evening room' }} />
